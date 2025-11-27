@@ -1,0 +1,6 @@
+﻿  Source.cpp
+Source.obj : error LNK2019: 在函式 "int __cdecl minimum(int const (* const)[4],int,int)" (?minimum@@YAHQEAY03$$CBHHH@Z)main 中參考了無法解析的外部符號
+Source.obj : error LNK2019: 在函式 "int __cdecl maximum(int const (* const)[4],int,int)" (?maximum@@YAHQEAY03$$CBHHH@Z)main 中參考了無法解析的外部符號
+Source.obj : error LNK2019: 在函式 "double __cdecl average(int const * const,int)" (?average@@YANQEBHH@Z)main 中參考了無法解析的外部符號
+Source.obj : error LNK2019: 在函式 "void __cdecl printArray(int const (* const)[4],int,int)" (?printArray@@YAXQEAY03$$CBHHH@Z)main 中參考了無法解析的外部符號
+C:\Users\USER\Desktop\程式11.27\Project7\x64\Debug\Project7.exe : fatal error LNK1120: 4 個無法解析的外部符號

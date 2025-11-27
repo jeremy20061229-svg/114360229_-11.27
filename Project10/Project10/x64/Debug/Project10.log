@@ -1,0 +1,6 @@
+﻿  Source.cpp
+C:\Users\USER\Desktop\程式11.27\Project10\Project10\Source.cpp(1,6): warning C4326: 'main' 的傳回類型應該是 'int'，而非 'void'
+C:\Users\USER\Desktop\程式11.27\Project10\Project10\Source.cpp(4,13): error C3861: 'addbyone': 找不到識別項
+C:\Users\USER\Desktop\程式11.27\Project10\Project10\Source.cpp(5,5): error C3861: 'printf': 找不到識別項
+C:\Users\USER\Desktop\程式11.27\Project10\Project10\Source.cpp(6,5): error C3861: 'system': 找不到識別項
+C:\Users\USER\Desktop\程式11.27\Project10\Project10\Source.cpp(12,5): error C3861: 'printf': 找不到識別項
